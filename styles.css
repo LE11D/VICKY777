@@ -1,0 +1,99 @@
+/* Variables de couleurs - Thème Rose & Blanc */
+:root {
+    --primary-color: #E91E63;        /* Rose vif */
+    --primary-light: #F8BBD0;       /* Rose clair */
+    --primary-dark: #C2185B;        /* Rose foncé */
+    --secondary-color: #FFF5F7;     /* Rose très clair */
+    --accent-color: #FF4081;        /* Rose accent */
+    --background-color: #ffffff;    /* Blanc pur */
+    --card-bg: #fff9fb;            /* Blanc rosé très clair */
+    --text-color: #333333;          /* Gris foncé pour le texte principal */
+    --light-text: #666666;          /* Gris moyen pour le texte secondaire */
+    --border-color: #F3E5F5;        /* Rose très clair pour les bordures */
+    --shadow: 0 4px 20px rgba(233, 30, 99, 0.1); /* Ombre avec une teinte rose */
+    --transition: all 0.3s ease;
+}
+
+/* Bouton de panier flottant */
+.floating-cart-btn {
+    position: fixed;
+    bottom: 2rem;
+    right: 2rem;
+    width: 60px;
+    height: 60px;
+    background: linear-gradient(135deg, var(--primary-color), var(--primary-dark));
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    cursor: pointer;
+    z-index: 999;
+    transition: var(--transition);
+    border: none;
+    color: white;
+    font-size: 1.5rem;
+}
+
+.floating-cart-btn:hover {
+    transform: translateY(-3px) scale(1.1);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
+}
+
+.floating-cart-btn:active {
+    transform: translateY(1px);
+}
+
+/* Badge de compteur */
+.cart-count-badge {
+    position: absolute;
+    top: -5px;
+    right: -5px;
+    background: #ff4757;
+    color: white;
+    border-radius: 50%;
+    width: 24px;
+    height: 24px;
+    display: none; /* Caché par défaut */
+    align-items: center;
+    justify-content: center;
+    font-size: 0.7rem;
+    font-weight: bold;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+    transition: var(--transition);
+}
+
+/* Animation de pulsation pour le badge */
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.2); }
+    100% { transform: scale(1); }
+}
+
+.cart-count-badge.pulse {
+    animation: pulse 0.5s ease-in-out;
+}
+
+/* Animation d'apparition */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Reset et styles de base */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}

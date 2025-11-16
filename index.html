@@ -1,0 +1,743 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Boutique Vicky - Crêpes Gourmandes & Mode Élégante</title>
+    <meta name="description" content="Découvrez les délicieuses crêpes et la collection de vêtements tendance de la Boutique Vicky. Commandez en ligne et profitez de la livraison rapide.">
+    <meta name="keywords" content="crêpes, vêtements, mode, boutique en ligne, livraison, pâtisserie, style">
+    <meta name="author" content="Boutique Vicky">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="https://img.icons8.com/color/96/000000/pancake.png">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://boutique-vicky.com/">
+    <meta property="og:title" content="Boutique Vicky - Crêpes & Vêtements">
+    <meta property="og:description" content="Découvrez nos délicieuses crêpes et notre collection de vêtements tendance.">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1509449719593-023d0e4a2d3a">
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://boutique-vicky.com/">
+    <meta property="twitter:title" content="Boutique Vicky - Crêpes & Vêtements">
+    <meta property="twitter:description" content="Découvrez nos délicieuses crêpes et notre collection de vêtements tendance.">
+    <meta property="twitter:image" content="https://images.unsplash.com/photo-1509449719593-023d0e4a2d3a">
+</head>
+<body>
+    <!-- Barre de chargement -->
+    <div class="page-loader">
+        <div class="spinner"></div>
+    </div>
+    
+    <!-- Bouton retour en haut -->
+    <button id="back-to-top" aria-label="Retour en haut">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+    
+    <!-- En-tête -->
+    <header id="header">
+        <div class="container">
+            <div class="logo">
+                <span>Boutique Vicky</span>
+            </div>
+            
+            <nav class="main-nav">
+                <ul class="nav-links">
+                    <li><a href="#accueil" class="nav-link active" data-section="accueil">Accueil</a></li>
+                    <li><a href="#crepes" class="nav-link" data-section="crepes">Nos Crêpes</a></li>
+                    <li><a href="#vetements" class="nav-link" data-section="vetements">Vêtements</a></li>
+                    <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+                </ul>
+                
+                <div class="nav-actions">
+                    <button class="panier-btn" id="open-panier" aria-label="Ouvrir le panier">
+                        <i class="fas fa-shopping-bag"></i>
+                        <span class="panier-count" id="panier-count">0</span>
+                    </button>
+                    
+                    <button class="menu-toggle" id="menu-toggle" aria-label="Menu mobile">
+                        <span class="bar"></span>
+                        <span class="bar"></span>
+                        <span class="bar"></span>
+                    </button>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Bannière principale -->
+    <section id="accueil" class="banner">
+        <div class="banner-content">
+            <h1 class="animate__animated animate__fadeInDown">Boutique Vicky</h1>
+            <p class="animate__animated animate__fadeInUp animate__delay-1s">Découvrez l'alliance parfaite entre gourmandise et élégance</p>
+            <div class="banner-buttons animate__animated animate__fadeInUp animate__delay-1s">
+                <a href="#crepes" class="btn btn-primary">Nos Crêpes</a>
+                <a href="#vetements" class="btn btn-outline">Vêtements</a>
+            </div>
+        </div>
+        <a href="#crepes" class="scroll-down" aria-label="Faire défiler vers le bas">
+            <i class="fas fa-chevron-down"></i>
+        </a>
+    </section>
+
+    <!-- Section À propos -->
+    <section id="apropos" class="about-section">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>Notre Histoire</h2>
+                    <p>Fondée en 2023, la Boutique Vicky allie l'art de la pâtisserie française à l'élégance vestimentaire. Notre passion pour les saveurs authentiques et le style intemporel se reflète dans chacune de nos créations.</p>
+                    <div class="features">
+                        <div class="feature">
+                            <i class="fas fa-leaf"></i>
+                            <span>Ingrédients frais & locaux</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-tshirt"></i>
+                            <span>Vêtements de qualité</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-truck"></i>
+                            <span>Livraison rapide</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1509449719593-023d0e4a2d3a?ixlib=rb-1.2.1&auto=format&fit=crop&w=1000&q=80" alt="Notre équipe" loading="lazy">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Crêpes -->
+    <section id="crepes" class="products">
+        <div class="container">
+            <div class="section-title">
+                <h2>Nos Délicieuses Crêpes</h2>
+                <p>Découvrez notre sélection de crêpes sucrées et salées faites maison</p>
+            </div>
+            <div class="category-banner" style="background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('https://images.unsplash.com/photo-1551024601-bec78aea704c?ixlib=rb-4.1.0&auto=format&fit=crop&w=2000&q=80') no-repeat center center/cover; margin-bottom: 3rem; padding: 4rem 2rem; border-radius: 12px; text-align: center; color: white;">
+                <h3 style="font-size: 2rem; margin-bottom: 1rem;">Des saveurs uniques pour tous les goûts</h3>
+                <p style="max-width: 800px; margin: 0 auto; font-size: 1.1rem;">Préparées avec des ingrédients frais et de qualité supérieure</p>
+            </div>
+            <div class="product-grid" id="crepes-grid">
+                <!-- Les produits seront ajoutés dynamiquement par JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Vêtements en Vente -->
+    <section id="vetements" class="products">
+        <div class="container">
+            <div class="section-title">
+                <h2>Vêtements en Promotion</h2>
+                <p>Découvrez notre collection de vêtements à prix réduits</p>
+            </div>
+            
+            <div class="category-banner" style="background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('https://images.unsplash.com/photo-1489987707025-afc232f7ea0f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2000&q=80') no-repeat center center/cover; margin: 3rem 0; padding: 4rem 2rem; border-radius: 12px; text-align: center; color: white;">
+                <h3 style="font-size: 2rem; margin-bottom: 1rem;">Jusqu'à -50% sur la collection</h3>
+                <p style="max-width: 800px; margin: 0 auto; font-size: 1.1rem;">Profitez de nos offres spéciales sur une sélection de vêtements</p>
+            </div>
+
+            <div class="product-grid">
+                <!-- Produit 1 -->
+                <div class="product-card">
+                    <div class="product-badge">-30%</div>
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1576871337622-98d48d1cf531?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80" alt="Tablier de cuisine" loading="lazy">
+                    </div>
+                    <div class="product-info">
+                        <h3>Tablier de Cuisine Professionnel</h3>
+                        <div class="product-price">
+                            <span class="price">27,99 €</span>
+                            <span class="old-price">39,99 €</span>
+                        </div>
+                        <button class="add-to-cart" data-product="Tablier de Cuisine" data-price="27.99">
+                            <i class="fas fa-shopping-cart"></i> Ajouter au panier
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Produit 2 -->
+                <div class="product-card">
+                    <div class="product-badge">Nouveau</div>
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1581655353564-df123a1eb820?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80" alt="T-shirt Crêperie" loading="lazy">
+                    </div>
+                    <div class="product-info">
+                        <h3>T-shirt "Je Suis Crêpologue"</h3>
+                        <div class="product-price">
+                            <span class="price">24,99 €</span>
+                        </div>
+                        <button class="add-to-cart" data-product="T-shirt Crêpologue" data-price="24.99">
+                            <i class="fas fa-shopping-cart"></i> Ajouter au panier
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Produit 3 -->
+                <div class="product-card">
+                    <div class="product-badge">-20%</div>
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1592878909729-369e1e860a61?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80" alt="Bonnet de cuisine" loading="lazy">
+                    </div>
+                    <div class="product-info">
+                        <h3>Bonnet de Cuisinier Professionnel</h3>
+                        <div class="product-price">
+                            <span class="price">14,99 €</span>
+                            <span class="old-price">18,99 €</span>
+                        </div>
+                        <button class="add-to-cart" data-product="Bonnet de Cuisinier" data-price="14.99">
+                            <i class="fas fa-shopping-cart"></i> Ajouter au panier
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Produit 4 -->
+                <div class="product-card">
+                    <div class="product-badge">Meilleure vente</div>
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1589985270828-4cfe7396fcbf?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80" alt="T-shirt Amateur de Crêpes" loading="lazy">
+                    </div>
+                    <div class="product-info">
+                        <h3>T-shirt "Amateur de Crêpes"</h3>
+                        <div class="product-price">
+                            <span class="price">22,99 €</span>
+                        </div>
+                        <button class="add-to-cart" data-product="T-shirt Amateur de Crêpes" data-price="22.99">
+                            <i class="fas fa-shopping-cart"></i> Ajouter au panier
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Produit 5 -->
+                <div class="product-card">
+                    <div class="product-badge">-15%</div>
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80" alt="Robe d'été légère" loading="lazy">
+                    </div>
+                    <div class="product-info">
+                        <h3>Robe d'Été Légère</h3>
+                        <div class="product-price">
+                            <span class="price">34,99 €</span>
+                            <span class="old-price">40,99 €</span>
+                        </div>
+                        <button class="add-to-cart" data-product="Robe d'Été Légère" data-price="34.99">
+                            <i class="fas fa-shopping-cart"></i> Ajouter au panier
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Produit 6 -->
+                <div class="product-card">
+                    <div class="product-badge">Nouveauté</div>
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1529374255404-311a2a4f1fd9?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80" alt="Sac à dos de cuisine" loading="lazy">
+                    </div>
+                    <div class="product-info">
+                        <h3>Sac à Dos de Cuisine</h3>
+                        <div class="product-price">
+                            <span class="price">45,99 €</span>
+                        </div>
+                        <button class="add-to-cart" data-product="Sac à Dos de Cuisine" data-price="45.99">
+                            <i class="fas fa-shopping-cart"></i> Ajouter au panier
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Produit 7 -->
+                <div class="product-card">
+                    <div class="product-badge">-25%</div>
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1525507119028-ed4c629a60a3?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80" alt="Chemise à carreaux" loading="lazy">
+                    </div>
+                    <div class="product-info">
+                        <h3>Chemise à Carreaux Vichy</h3>
+                        <div class="product-price">
+                            <span class="price">29,99 €</span>
+                            <span class="old-price">39,99 €</span>
+                        </div>
+                        <button class="add-to-cart" data-product="Chemise à Carreaux Vichy" data-price="29.99">
+                            <i class="fas fa-shopping-cart"></i> Ajouter au panier
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Produit 8 -->
+                <div class="product-card">
+                    <div class="product-badge">Édition limitée</div>
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1586363104862-3a5e2ab60d99?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80" alt="T-shirt Breton" loading="lazy">
+                    </div>
+                    <div class="product-info">
+                        <h3>T-shirt Breton Rayé</h3>
+                        <div class="product-price">
+                            <span class="price">32,99 €</span>
+                        </div>
+                        <button class="add-to-cart" data-product="T-shirt Breton Rayé" data-price="32.99">
+                            <i class="fas fa-shopping-cart"></i> Ajouter au panier
+                        </button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center" style="margin-top: 3rem;">
+                <a href="#" class="btn">Voir tous les vêtements</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bannière promotionnelle -->
+    <section class="promo-banner">
+        <div class="container">
+            <h3>Livraison gratuite à partir de 10 000 FCFA</h3>
+            <p>Commandez maintenant et recevez votre commande en moins de 24h</p>
+            <a href="#crepes" class="btn btn-light">Commander maintenant</a>
+        </div>
+    </section>
+
+    <!-- Section Vêtements -->
+    <section id="vetements" class="products bg-light">
+        <div class="container">
+            <div class="section-title">
+                <h2>Notre Collection Vêtements</h2>
+                <p>Découvrez notre sélection de vêtements tendance pour toutes les occasions</p>
+            </div>
+            <div class="category-banner" style="background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('https://images.unsplash.com/photo-1445205170230-053b83016042?ixlib=rb-4.1.0&auto=format&fit=crop&w=2000&q=80') no-repeat center center/cover; margin: 3rem 0; padding: 4rem 2rem; border-radius: 12px; text-align: center; color: white;">
+                <h3 style="font-size: 2rem; margin-bottom: 1rem;">Mode élégante et tendance</h3>
+                <p style="max-width: 800px; margin: 0 auto; font-size: 1.1rem;">Des pièces uniques pour un style qui vous ressemble</p>
+            </div>
+    <!-- Section Rose Banc -->
+    <section id="rose-banc" class="rose-banc">
+        <div class="container">
+            <div class="rose-banc-content">
+                <h2 class="animate-on-scroll">Découvrez Rose Banc</h2>
+                <p class="animate-on-scroll">Une expérience unique alliant élégance et raffinement pour sublimer votre quotidien. Découvrez notre collection exclusive inspirée des plus belles roses.</p>
+                
+                <div class="rose-banc-features">
+                    <div class="feature-card animate-on-scroll">
+                        <div class="feature-icon">
+                            <i class="fas fa-spa"></i>
+                        </div>
+                        <h3>Qualité Premium</h3>
+                        <p>Des matériaux de la plus haute qualité sélectionnés avec soin pour un confort et une durabilité inégalés.</p>
+                    </div>
+                    
+                    <div class="feature-card animate-on-scroll">
+                        <div class="feature-icon">
+                            <i class="fas fa-palette"></i>
+                        </div>
+                        <h3>Design Élégant</h3>
+                        <p>Des créations uniques qui allient modernité et élégance intemporelle pour un style raffiné.</p>
+                    </div>
+                    
+                    <div class="feature-card animate-on-scroll">
+                        <div class="feature-icon">
+                            <i class="fas fa-leaf"></i>
+                        </div>
+                        <h3>Éco-responsable</h3>
+                        <p>Engagés pour la planète avec des matériaux durables et des procédés respectueux de l'environnement.</p>
+                    </div>
+                </div>
+                
+                <div class="rose-banc-cta animate-on-scroll">
+                    <a href="#contact" class="btn">Découvrir la collection</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Articles -->
+    <section id="articles" class="articles">
+        <div class="container">
+            <div class="section-title">
+                <h2>Notre Blog</h2>
+                <p>Découvrez nos conseils, recettes et tendances mode</p>
+            </div>
+
+            <div class="articles-grid">
+                <!-- Article 1 - Gastronomie -->
+                <article class="article-card">
+                    <div class="article-image">
+                        <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?ixlib=rb-4.1.0&auto=format&fit=crop&w=800&q=80" alt="Dégustation de crêpes" loading="lazy">
+                        <span class="article-category">Gastronomie</span>
+                    </div>
+                    <div class="article-content">
+                        <h3>Les secrets d'une pâte à crêpes parfaite</h3>
+                        <p class="article-excerpt">Découvrez nos astuces pour réussir à coup sûr votre pâte à crêpes, légère et parfumée à souhait.</p>
+                        <div class="article-meta">
+                            <span class="article-date">15 Nov. 2025</span>
+                            <a href="#" class="article-link">Lire l'article →</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Article 2 - Mode -->
+                <article class="article-card">
+                    <div class="article-image">
+                        <img src="https://images.unsplash.com/photo-1485462537746-965f33f7f6a7?ixlib=rb-4.1.0&auto=format&fit=crop&w=800&q=80" alt="Mode tendance" loading="lazy">
+                        <span class="article-category">Mode</span>
+                    </div>
+                    <div class="article-content">
+                        <h3>Les tendances mode de l'automne 2025</h3>
+                        <p class="article-excerpt">Découvrez les pièces incontournables à adopter cette saison pour un look tendance et élégant.</p>
+                        <div class="article-meta">
+                            <span class="article-date">10 Nov. 2025</span>
+                            <a href="#" class="article-link">Lire l'article →</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Article 3 - Recettes -->
+                <article class="article-card">
+                    <div class="article-image">
+                        <img src="https://images.unsplash.com/photo-1518492104633-130d0cc84637?ixlib=rb-4.1.0&auto=format&fit=crop&w=800&q=80" alt="Recette spéciale" loading="lazy">
+                        <span class="article-category">Recettes</span>
+                    </div>
+                    <div class="article-content">
+                        <h3>Notre recette secrète de crêpe au chocolat</h3>
+                        <p class="article-excerpt">La recette exclusive de notre célèbre crêpe au chocolat, un délice à reproduire chez vous.</p>
+                        <div class="article-meta">
+                            <span class="article-date">5 Nov. 2025</span>
+                            <a href="#" class="article-link">Lire l'article →</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Article 4 - Accessoires -->
+                <article class="article-card">
+                    <div class="article-image">
+                        <img src="https://images.unsplash.com/photo-1551024601-bec78aea704c?ixlib=rb-4.1.0&auto=format&fit=crop&w=800&q=80" alt="Accessoires tendance" loading="lazy">
+                        <span class="article-category">Accessoires</span>
+                    </div>
+                    <div class="article-content">
+                        <h3>Les accessoires qui vont sublimer votre garde-robe</h3>
+                        <p class="article-excerpt">Découvrez comment les bons accessoires peuvent transformer totalement une tenue.</p>
+                        <div class="article-meta">
+                            <span class="article-date">1 Nov. 2025</span>
+                            <a href="#" class="article-link">Lire l'article →</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Article 5 - Nutrition -->
+                <article class="article-card">
+                    <div class="article-image">
+                        <img src="https://images.unsplash.com/photo-1509449719591-64c66d469aad?ixlib=rb-4.1.0&auto=format&fit=crop&w=800&q=80" alt="Déjeuner sain" loading="lazy">
+                        <span class="article-category">Nutrition</span>
+                    </div>
+                    <div class="article-content">
+                        <h3>Nos conseils pour un petit-déjeuner équilibré</h3>
+                        <p class="article-excerpt">Commencez votre journée du bon pied avec ces idées de petits-déjeuners sains et gourmands.</p>
+                        <div class="article-meta">
+                            <span class="article-date">28 Oct. 2025</span>
+                            <a href="#" class="article-link">Lire l'article →</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Article 6 - Style Homme -->
+                <article class="article-card">
+                    <div class="article-image">
+                        <img src="https://images.unsplash.com/photo-1529374255404-311a2a4f1fd9?ixlib=rb-4.1.0&auto=format&fit=crop&w=800&q=80" alt="Mode homme" loading="lazy">
+                        <span class="article-category">Style Homme</span>
+                    </div>
+                    <div class="article-content">
+                        <h3>Le style décontracté chic pour homme</h3>
+                        <p class="article-excerpt">Comment allier confort et élégance pour un look parfait au quotidien.</p>
+                        <div class="article-meta">
+                            <span class="article-date">25 Oct. 2025</span>
+                            <a href="#" class="article-link">Lire l'article →</a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+
+            <div class="text-center" style="margin-top: 4rem;">
+                <a href="#" class="btn">Voir tous les articles</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Témoignages -->
+    <section id="temoignages" class="testimonials">
+        <div class="container">
+            <div class="section-title">
+                <h2>Ce que disent nos clients</h2>
+                <p>Découvrez les avis de nos clients satisfaits</p>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">"Les crêpes sont tout simplement délicieuses ! La pâte est légère et les garnitures généreuses. Je recommande vivement !"</p>
+                        <div class="testimonial-author">
+                            <img src="https://randomuser.me/api/portraits/women/32.jpg" alt="Avis client">
+                            <div>
+                                <h4>Marie K.</h4>
+                                <span>Abidjan</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">"J'ai acheté une robe pour un événement et j'ai reçu de nombreux compliments. La qualité est au rendez-vous !"</p>
+                        <div class="testimonial-author">
+                            <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Avis client">
+                            <div>
+                                <h4>Sophie T.</h4>
+                                <span>Yamoussoukro</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="far fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">"Service client réactif et livraison rapide. Les produits correspondent parfaitement à la description. Je reviendrai !"</p>
+                        <div class="testimonial-author">
+                            <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Avis client">
+                            <div>
+                                <h4>Jean D.</h4>
+                                <span>Bouaké</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Contact -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h2>Contactez-nous</h2>
+                    <p>Une question ? Une commande spéciale ? Notre équipe est là pour vous aider.</p>
+                    
+                    <div class="contact-method">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Téléphone</h4>
+                            <a href="tel:+2250712062419">+225 07 12 06 24 19</a>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-method">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <a href="mailto:contact@boutique-vicky.com">contact@boutique-vicky.com</a>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-method">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Adresse</h4>
+                            <p>123 Avenue des Champs-Élysées, Abidjan, Côte d'Ivoire</p>
+                        </div>
+                    </div>
+                    
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                
+                <form class="contact-form" id="contact-form">
+                    <div class="form-group">
+                        <input type="text" id="name" name="name" placeholder="Votre nom" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" name="email" placeholder="Votre email" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="tel" id="phone" name="phone" placeholder="Votre téléphone">
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" name="message" rows="5" placeholder="Votre message" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Envoyer le message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Panier -->
+    <div id="panier" class="panier-overlay">
+        <div class="panier-content">
+            <div class="panier-header">
+                <h2>Votre Panier</h2>
+                <button class="close-panier" aria-label="Fermer le panier">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            
+            <div class="panier-body">
+                <div class="panier-empty" id="panier-empty">
+                    <i class="fas fa-shopping-basket"></i>
+                    <p>Votre panier est vide</p>
+                    <a href="#crepes" class="btn btn-primary">Découvrir nos produits</a>
+                </div>
+                
+                <div class="panier-items" id="panier-items">
+                    <!-- Les articles du panier seront ajoutés ici dynamiquement -->
+                </div>
+            </div>
+            
+            <div class="panier-footer">
+                <div class="panier-totals">
+                    <div class="total-row">
+                        <span>Sous-total</span>
+                        <span id="sous-total">0 FCFA</span>
+                    </div>
+                    <div class="total-row">
+                        <span>Livraison</span>
+                        <span id="frais-livraison">Calculé à l'étape suivante</span>
+                    </div>
+                    <div class="total-row grand-total">
+                        <span>Total</span>
+                        <span id="total-panier">0 FCFA</span>
+                    </div>
+                </div>
+                
+                <button id="valider-commande" class="btn btn-whatsapp">
+                    <i class="fab fa-whatsapp"></i>
+                    <span>Valider sur WhatsApp</span>
+                </button>
+                
+                <p class="secure-payment">
+                    <i class="fas fa-lock"></i>
+                    Paiement sécurisé
+                </p>
+                
+                <div class="accepted-payments">
+                    <i class="fab fa-cc-visa"></i>
+                    <i class="fab fa-cc-mastercard"></i>
+                    <i class="fab fa-cc-paypal"></i>
+                    <i class="fas fa-mobile-alt"></i>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Overlay pour le panier -->
+    <div class="overlay" id="overlay"></div>
+    
+    <!-- Notification -->
+    <div class="notification" id="notification"></div>
+    
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-about">
+                    <div class="logo">Boutique Vicky</div>
+                    <p>Votre destination pour des crêpes délicieuses et des vêtements tendance. Qualité et satisfaction garanties.</p>
+                    <div class="footer-social">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="Pinterest"><i class="fab fa-pinterest-p"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-links">
+                    <h3>Liens rapides</h3>
+                    <ul>
+                        <li><a href="#accueil">Accueil</a></li>
+                        <li><a href="#crepes">Nos Crêpes</a></li>
+                        <li><a href="#vetements">Vêtements</a></li>
+                        <li><a href="#apropos">À propos</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-contact">
+                    <h3>Contactez-nous</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> 123 Avenue des Champs-Élysées, Abidjan</p>
+                    <p><i class="fas fa-phone"></i> +225 07 12 06 24 19</p>
+                    <p><i class="fas fa-envelope"></i> contact@boutique-vicky.com</p>
+                </div>
+                
+                <div class="footer-newsletter">
+                    <h3>Newsletter</h3>
+                    <p>Inscrivez-vous pour recevoir nos offres spéciales</p>
+                    <form class="newsletter-form" id="newsletter-form">
+                        <div class="form-group">
+                            <input type="email" placeholder="Votre email" required>
+                            <button type="submit" aria-label="S'inscrire">
+                                <i class="fas fa-paper-plane"></i>
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2023 Boutique Vicky. Tous droits réservés.</p>
+                <div class="footer-legal">
+                    <a href="#">Mentions légales</a>
+                    <span>|</span>
+                    <a href="#">Politique de confidentialité</a>
+                    <span>|</span>
+                    <a href="#">Conditions générales</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.4/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.4/ScrollTrigger.min.js"></script>
+    <!-- Bouton de panier flottant -->
+    <button class="floating-cart-btn" id="floatingCartBtn" aria-label="Voir le panier">
+        <i class="fas fa-shopping-cart"></i>
+        <span class="cart-count-badge" id="cartCountBadge">0</span>
+    </button>
+
+    <script src="script.js"></script>
+    <!-- Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-XXXXXXXXXX');
+    </script>
+</body>
+</html>
